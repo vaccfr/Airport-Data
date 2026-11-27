@@ -810,6 +810,21 @@
             },
             {
               "icao": "LFPG",
+              "position_code": "LFPG_N_APP",
+              "callsign": "De Gaulle Approach",
+              "frequency": "121.155",
+              "solo_rating": "S2",
+              "position_type": "APP",
+              "allowed_ratings": [
+                "S3",
+                "C1",
+                "C3",
+                "I1",
+                "I3"
+              ]
+            },
+            {
+              "icao": "LFPG",
               "position_code": "LFPG_N_DEP",
               "callsign": "De Gaulle Departure",
               "frequency": "124.355",
@@ -858,21 +873,6 @@
               "position_code": "LFPG_FS_APP",
               "callsign": "De Gaulle Arrival",
               "frequency": "118.155",
-              "solo_rating": "S2",
-              "position_type": "APP",
-              "allowed_ratings": [
-                "S3",
-                "C1",
-                "C3",
-                "I1",
-                "I3"
-              ]
-            },
-            {
-              "icao": "LFPG",
-              "position_code": "LFPG_N_APP",
-              "callsign": "De Gaulle Approach",
-              "frequency": "121.155",
               "solo_rating": "S2",
               "position_type": "APP",
               "allowed_ratings": [
@@ -1182,6 +1182,21 @@
             },
             {
               "icao": "LFPO",
+              "position_code": "LFPO_APP",
+              "callsign": "Orly Approach",
+              "frequency": "123.880",
+              "solo_rating": "S2",
+              "position_type": "APP",
+              "allowed_ratings": [
+                "S3",
+                "C1",
+                "C3",
+                "I1",
+                "I3"
+              ]
+            },
+            {
+              "icao": "LFPO",
               "position_code": "LFPO_DEP",
               "callsign": "Orly Departure",
               "frequency": "127.755",
@@ -1200,21 +1215,6 @@
               "position_code": "LFPO_F_APP",
               "callsign": "Orly Arrival",
               "frequency": "124.455",
-              "solo_rating": "S2",
-              "position_type": "APP",
-              "allowed_ratings": [
-                "S3",
-                "C1",
-                "C3",
-                "I1",
-                "I3"
-              ]
-            },
-            {
-              "icao": "LFPO",
-              "position_code": "LFPO_APP",
-              "callsign": "Orly Approach",
-              "frequency": "123.880",
               "solo_rating": "S2",
               "position_type": "APP",
               "allowed_ratings": [
@@ -5185,6 +5185,21 @@
             },
             {
               "icao": "LFBO",
+              "position_code": "LFBO_AE_APP",
+              "callsign": "Toulouse Approach",
+              "frequency": "129.305",
+              "solo_rating": "S2",
+              "position_type": "APP",
+              "allowed_ratings": [
+                "S3",
+                "C1",
+                "C3",
+                "I1",
+                "I3"
+              ]
+            },
+            {
+              "icao": "LFBO",
               "position_code": "LFBO_I_APP",
               "callsign": "Toulouse Information",
               "frequency": "123.930",
@@ -5203,21 +5218,6 @@
               "position_code": "LFBO_F_APP",
               "callsign": "Blagnac Approach",
               "frequency": "121.105",
-              "solo_rating": "S2",
-              "position_type": "APP",
-              "allowed_ratings": [
-                "S3",
-                "C1",
-                "C3",
-                "I1",
-                "I3"
-              ]
-            },
-            {
-              "icao": "LFBO",
-              "position_code": "LFBO_AE_APP",
-              "callsign": "Toulouse Approach",
-              "frequency": "129.305",
               "solo_rating": "S2",
               "position_type": "APP",
               "allowed_ratings": [
@@ -6662,6 +6662,21 @@
             },
             {
               "icao": "LFLL",
+              "position_code": "LFLL_VW_APP",
+              "callsign": "Lyon Approach",
+              "frequency": "136.075",
+              "solo_rating": "S2",
+              "position_type": "APP",
+              "allowed_ratings": [
+                "S3",
+                "C1",
+                "C3",
+                "I1",
+                "I3"
+              ]
+            },
+            {
+              "icao": "LFLL",
               "position_code": "LFLL_F_APP",
               "callsign": "Lyon Director",
               "frequency": "120.230",
@@ -6710,21 +6725,6 @@
               "position_code": "LFLL_VE_APP",
               "callsign": "Lyon Approach",
               "frequency": "131.315",
-              "solo_rating": "S2",
-              "position_type": "APP",
-              "allowed_ratings": [
-                "S3",
-                "C1",
-                "C3",
-                "I1",
-                "I3"
-              ]
-            },
-            {
-              "icao": "LFLL",
-              "position_code": "LFLL_VW_APP",
-              "callsign": "Lyon Approach",
-              "frequency": "136.075",
               "solo_rating": "S2",
               "position_type": "APP",
               "allowed_ratings": [
@@ -7433,11 +7433,11 @@
             },
             {
               "icao": "LFMN",
-              "position_code": "LFMN_ND_DEP",
-              "callsign": "Nice Departure",
-              "frequency": "130.830",
+              "position_code": "LFMN_NO_APP",
+              "callsign": "Nice Approach",
+              "frequency": "134.475",
               "solo_rating": "S2",
-              "position_type": "DEP",
+              "position_type": "APP",
               "allowed_ratings": [
                 "S3",
                 "C1",
@@ -7448,11 +7448,11 @@
             },
             {
               "icao": "LFMN",
-              "position_code": "LFMN_NO_APP",
-              "callsign": "Nice Approach",
-              "frequency": "134.475",
+              "position_code": "LFMN_ND_DEP",
+              "callsign": "Nice Departure",
+              "frequency": "130.830",
               "solo_rating": "S2",
-              "position_type": "APP",
+              "position_type": "DEP",
               "allowed_ratings": [
                 "S3",
                 "C1",
