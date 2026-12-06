@@ -61,3 +61,4 @@ airports = [
   { icao = "LFLH", atis = false },
   { icao = "LFSM", atis = false },
 ]
+runways_only = ["LSGG", "ELLX", "EBOS", "LSZH", "LSZB", "LSGC", "EBCI", "EDSB", "EDTL"]

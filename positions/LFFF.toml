@@ -104,6 +104,7 @@ airports = [
   { icao = "LFLA", atis = false },
   { icao = "LFOJ", atis = false },
 ]
+runways_only = ["LSGG", "ELLX", "EBOS", "LSZH", "LSZB", "LSGC", "EBCI", "EDSB", "EDTL"]
 
 [[position]]
 match = ["PAR_RPAE_CTR"]
@@ -124,6 +125,7 @@ airports = [
   { icao = "LFLA", atis = false },
   { icao = "LFOJ", atis = false },
 ]
+runways_only = ["LSGG", "ELLX", "EBOS", "LSZH", "LSZB", "LSGC", "EBCI", "EDSB", "EDTL"]
 
 [[position]]
 match = ["PAR_RPAW_CTR"]
@@ -139,3 +141,4 @@ airports = [
   { icao = "LFAQ", atis = false },
   { icao = "LFOJ", atis = false },
 ]
+runways_only = ["LSGG", "ELLX", "EBOS", "LSZH", "LSZB", "LSGC", "EBCI", "EDSB", "EDTL"]

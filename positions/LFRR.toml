@@ -84,6 +84,7 @@ airports = [
   { icao = "LFEY", atis = false },
   { icao = "LFEC", atis = false },
 ]
+runways_only = ["LESO", "EGJJ", "EGJB"]
 
 [[position]]
 match = ["LFRR_NOR_CTR"]
@@ -102,6 +103,7 @@ airports = [
   { icao = "LFOV", atis = false },
   { icao = "LFEC", atis = false },
 ]
+runways_only = ["LESO", "EGJJ", "EGJB"]
 
 [[position]]
 match = ["LFRR_WST_CTR"]
@@ -118,3 +120,4 @@ airports = [
   { icao = "LFEQ", atis = false },
   { icao = "LFEY", atis = false },
 ]
+runways_only = ["LESO", "EGJJ", "EGJB"]
