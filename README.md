@@ -4,7 +4,7 @@ Airport data for the VATSIM France tools, maintained by the vACC and edited thro
 
 | Folder | Content | How it is edited |
 |---|---|---|
-| [`runways/`](runways/) | Runway geometry of the French airports: ends, true headings, thresholds, lengths | Generated at each AIRAC |
+| [`runways/`](runways/) | Runway geometry of the French airports and of the foreign airports next to the border: ends, true headings, thresholds, lengths | Generated at each AIRAC |
 | [`runway-use/`](runway-use/) | How runways are used: preferred configurations, conditions, restrictions, closures and linked airports, one file per FIR | By hand |
 | [`positions/`](positions/) | Control positions and the airports each one is responsible for, one file per FIR | By hand |
 | [`schemas/`](schemas/) | JSON Schemas of the datasets | Generated |
@@ -31,9 +31,11 @@ Every pull request runs the same check. Problems appear as annotations on the ch
 
 ## Runway database
 
-`runways/LF.json` lists each airport with its position, name and runways. Each runway has its two ends, with the true heading (computed from the threshold coordinates) and the threshold position, plus its length. The file records the AIRAC cycle it was generated from. Its schema is `schemas/runways.schema.json`.
+`runways/` holds one file per ICAO prefix. `LF.json` lists the French airports; the others list the foreign airports the French sector files also describe, which positions need for their arrivals (`runways_only`): `LS.json` (Geneva, Zurich, Bern, Les Eplatures), `EL.json` (Luxembourg), `EB.json`, `ED.json`, `EG.json` (Jersey, Guernsey) and `LE.json`. Each file lists each airport with its position, name and runways. Each runway has its two ends, with the true heading (computed from the threshold coordinates) and the threshold position, plus its length. Each file records the AIRAC cycle it was generated from. Their schema is `schemas/runways.schema.json`.
 
-The file is generated. Do not edit it by hand: see [CONTRIBUTING.md](CONTRIBUTING.md#airac-update) for the AIRAC update.
+An airport is defined in one file only. A foreign airport needs no runway-use rules: aras decides it from its published ATIS, or its longest runway facing into the wind.
+
+The files are generated. Do not edit them by hand: see [CONTRIBUTING.md](CONTRIBUTING.md#airac-update) for the AIRAC update.
 
 ## Runway use
 
