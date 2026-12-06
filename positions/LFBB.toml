@@ -121,3 +121,4 @@ airports = [
   { icao = "LFLX", atis = false },
   { icao = "LFSL", atis = false },
 ]
+runways_only = ["LESO"]

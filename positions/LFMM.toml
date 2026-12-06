@@ -60,6 +60,7 @@ airports = [
   { icao = "LFLP", atis = false },
   { icao = "LFLU", atis = false },
 ]
+runways_only = ["LSGG"]
 [[position]]
 match = ["LFLN_APP"]
 airports = ["LFLN"]
@@ -126,6 +127,7 @@ airports = [
   { icao = "LFTF", atis = false },
   { icao = "LFTH", atis = false },
 ]
+runways_only = ["LSGG"]
 [[position]]
 match = ["LFMM_E_CTR", "LFMM_RAE_CTR"]
 airports = [
@@ -138,6 +140,7 @@ airports = [
   { icao = "LFTF", atis = false },
   { icao = "LFTH", atis = false },
 ]
+runways_only = ["LSGG"]
 [[position]]
 match = ["LFMM_W_CTR", "LFMM_RAW_CTR"]
 airports = [
@@ -169,3 +172,4 @@ airports = [
   { icao = "LFMZ", atis = false },
   { icao = "LFTH", atis = false },
 ]
+runways_only = ["LSGG"]
