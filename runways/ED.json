@@ -1,0 +1,74 @@
+{
+  "$schema": "../schemas/runways.schema.json",
+  "airac": "2612",
+  "generatedAt": "2026-12-06T10:50:18.713Z",
+  "source": "EuroScope sector files",
+  "airports": {
+    "EDSB": {
+      "name": "KARLSRUHE/BADEN-BADEN",
+      "position": {
+        "lat": 48.779353,
+        "lon": 8.0805
+      },
+      "runways": [
+        {
+          "id": "03/21",
+          "lengthM": 2482,
+          "ends": [
+            {
+              "ident": "03",
+              "trueHeading": 31.7,
+              "magneticHeading": 30,
+              "threshold": {
+                "lat": 48.769858,
+                "lon": 8.071606
+              }
+            },
+            {
+              "ident": "21",
+              "trueHeading": 211.7,
+              "magneticHeading": 210,
+              "threshold": {
+                "lat": 48.788847,
+                "lon": 8.0894
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "EDTL": {
+      "name": "LAHR",
+      "position": {
+        "lat": 48.36925,
+        "lon": 7.827722
+      },
+      "runways": [
+        {
+          "id": "03/21",
+          "lengthM": 2998,
+          "ends": [
+            {
+              "ident": "03",
+              "trueHeading": 28.2,
+              "magneticHeading": 27,
+              "threshold": {
+                "lat": 48.357375,
+                "lon": 7.818131
+              }
+            },
+            {
+              "ident": "21",
+              "trueHeading": 208.2,
+              "magneticHeading": 207,
+              "threshold": {
+                "lat": 48.381128,
+                "lon": 7.837319
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

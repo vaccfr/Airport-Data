@@ -1,0 +1,41 @@
+{
+  "$schema": "../schemas/runways.schema.json",
+  "airac": "2612",
+  "generatedAt": "2026-12-06T10:50:18.713Z",
+  "source": "EuroScope sector files",
+  "airports": {
+    "LESO": {
+      "name": "SAN SEBASTIAN",
+      "position": {
+        "lat": 43.356389,
+        "lon": -1.790556
+      },
+      "runways": [
+        {
+          "id": "04/22",
+          "lengthM": 1427,
+          "ends": [
+            {
+              "ident": "04",
+              "trueHeading": 38.7,
+              "magneticHeading": 38,
+              "threshold": {
+                "lat": 43.351503,
+                "lon": -1.796136
+              }
+            },
+            {
+              "ident": "22",
+              "trueHeading": 218.7,
+              "magneticHeading": 218,
+              "threshold": {
+                "lat": 43.361519,
+                "lon": -1.785106
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

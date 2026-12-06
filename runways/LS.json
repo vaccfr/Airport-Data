@@ -1,0 +1,260 @@
+{
+  "$schema": "../schemas/runways.schema.json",
+  "airac": "2612",
+  "generatedAt": "2026-12-06T10:50:18.713Z",
+  "source": "EuroScope sector files",
+  "airports": {
+    "LSGC": {
+      "name": "LES EPLATURES",
+      "position": {
+        "lat": 47.084167,
+        "lon": 6.793333
+      },
+      "runways": [
+        {
+          "id": "05/23",
+          "lengthM": 1021,
+          "ends": [
+            {
+              "ident": "05",
+              "trueHeading": 54.2,
+              "magneticHeading": 51,
+              "threshold": {
+                "lat": 47.081358,
+                "lon": 6.787764
+              }
+            },
+            {
+              "ident": "23",
+              "trueHeading": 234.2,
+              "magneticHeading": 231,
+              "threshold": {
+                "lat": 47.086728,
+                "lon": 6.7987
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "LSGG": {
+      "name": "GENEVA",
+      "position": {
+        "lat": 46.238333,
+        "lon": 6.109444
+      },
+      "runways": [
+        {
+          "id": "04/22",
+          "lengthM": 3568,
+          "ends": [
+            {
+              "ident": "04",
+              "trueHeading": 45.4,
+              "magneticHeading": 43,
+              "threshold": {
+                "lat": 46.227842,
+                "lon": 6.093956
+              }
+            },
+            {
+              "ident": "22",
+              "trueHeading": 225.4,
+              "magneticHeading": 223,
+              "threshold": {
+                "lat": 46.250361,
+                "lon": 6.127006
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "LSZB": {
+      "name": "BERN/BELP",
+      "position": {
+        "lat": 46.912222,
+        "lon": 7.499444
+      },
+      "runways": [
+        {
+          "id": "14/32",
+          "lengthM": 1527,
+          "ends": [
+            {
+              "ident": "14",
+              "trueHeading": 140.2,
+              "magneticHeading": 137,
+              "threshold": {
+                "lat": 46.917939,
+                "lon": 7.492494
+              }
+            },
+            {
+              "ident": "32",
+              "trueHeading": 320.2,
+              "magneticHeading": 317,
+              "threshold": {
+                "lat": 46.907389,
+                "lon": 7.505361
+              }
+            }
+          ]
+        },
+        {
+          "id": "14R/32L",
+          "lengthM": 652,
+          "ends": [
+            {
+              "ident": "14R",
+              "trueHeading": 140.2,
+              "magneticHeading": 137,
+              "threshold": {
+                "lat": 46.914214,
+                "lon": 7.494469
+              }
+            },
+            {
+              "ident": "32L",
+              "trueHeading": 320.2,
+              "magneticHeading": 317,
+              "threshold": {
+                "lat": 46.909706,
+                "lon": 7.499964
+              }
+            }
+          ]
+        },
+        {
+          "id": "16/34",
+          "lengthM": 483,
+          "ends": [
+            {
+              "ident": "16",
+              "trueHeading": 160.3,
+              "magneticHeading": 158,
+              "threshold": {
+                "lat": 46.912706,
+                "lon": 7.494781
+              }
+            },
+            {
+              "ident": "34",
+              "trueHeading": 340.3,
+              "magneticHeading": 338,
+              "threshold": {
+                "lat": 46.908619,
+                "lon": 7.496919
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "LSZH": {
+      "name": "ZURICH",
+      "position": {
+        "lat": 47.458056,
+        "lon": 8.548056
+      },
+      "runways": [
+        {
+          "id": "01/19",
+          "lengthM": 288,
+          "ends": [
+            {
+              "ident": "01",
+              "trueHeading": 17.9,
+              "magneticHeading": 16,
+              "threshold": {
+                "lat": 47.449417,
+                "lon": 8.547747
+              }
+            },
+            {
+              "ident": "19",
+              "trueHeading": 197.9,
+              "magneticHeading": 196,
+              "threshold": {
+                "lat": 47.451881,
+                "lon": 8.548925
+              }
+            }
+          ]
+        },
+        {
+          "id": "10/28",
+          "lengthM": 2493,
+          "ends": [
+            {
+              "ident": "10",
+              "trueHeading": 96,
+              "magneticHeading": 93,
+              "threshold": {
+                "lat": 47.458939,
+                "lon": 8.537481
+              }
+            },
+            {
+              "ident": "28",
+              "trueHeading": 276,
+              "magneticHeading": 273,
+              "threshold": {
+                "lat": 47.4566,
+                "lon": 8.570453
+              }
+            }
+          ]
+        },
+        {
+          "id": "14/32",
+          "lengthM": 3147,
+          "ends": [
+            {
+              "ident": "14",
+              "trueHeading": 137.3,
+              "magneticHeading": 134,
+              "threshold": {
+                "lat": 47.482092,
+                "lon": 8.536075
+              }
+            },
+            {
+              "ident": "32",
+              "trueHeading": 317.3,
+              "magneticHeading": 314,
+              "threshold": {
+                "lat": 47.461292,
+                "lon": 8.564461
+              }
+            }
+          ]
+        },
+        {
+          "id": "16/34",
+          "lengthM": 3243,
+          "ends": [
+            {
+              "ident": "16",
+              "trueHeading": 155,
+              "magneticHeading": 152,
+              "threshold": {
+                "lat": 47.475714,
+                "lon": 8.535936
+              }
+            },
+            {
+              "ident": "34",
+              "trueHeading": 335,
+              "magneticHeading": 332,
+              "threshold": {
+                "lat": 47.449275,
+                "lon": 8.554142
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

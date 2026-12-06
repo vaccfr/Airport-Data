@@ -1,0 +1,74 @@
+{
+  "$schema": "../schemas/runways.schema.json",
+  "airac": "2612",
+  "generatedAt": "2026-12-06T10:50:18.713Z",
+  "source": "EuroScope sector files",
+  "airports": {
+    "EGJB": {
+      "name": "GUERNSEY",
+      "position": {
+        "lat": 49.435,
+        "lon": -2.602778
+      },
+      "runways": [
+        {
+          "id": "09/27",
+          "lengthM": 1459,
+          "ends": [
+            {
+              "ident": "09",
+              "trueHeading": 87.6,
+              "magneticHeading": 87,
+              "threshold": {
+                "lat": 49.434628,
+                "lon": -2.613703
+              }
+            },
+            {
+              "ident": "27",
+              "trueHeading": 267.6,
+              "magneticHeading": 267,
+              "threshold": {
+                "lat": 49.435186,
+                "lon": -2.59355
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "EGJJ": {
+      "name": "JERSEY",
+      "position": {
+        "lat": 49.208056,
+        "lon": -2.195556
+      },
+      "runways": [
+        {
+          "id": "08/26",
+          "lengthM": 1552,
+          "ends": [
+            {
+              "ident": "08",
+              "trueHeading": 82.7,
+              "magneticHeading": 82,
+              "threshold": {
+                "lat": 49.207067,
+                "lon": -2.206094
+              }
+            },
+            {
+              "ident": "26",
+              "trueHeading": 262.7,
+              "magneticHeading": 262,
+              "threshold": {
+                "lat": 49.208833,
+                "lon": -2.184906
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "../schemas/runways.schema.json",
+  "airac": "2612",
+  "generatedAt": "2026-12-06T10:50:18.713Z",
+  "source": "EuroScope sector files",
+  "airports": {
+    "ELLX": {
+      "name": "LUXEMBOURG",
+      "position": {
+        "lat": 49.623333,
+        "lon": 6.204444
+      },
+      "runways": [
+        {
+          "id": "06/24",
+          "lengthM": 3993,
+          "ends": [
+            {
+              "ident": "06",
+              "trueHeading": 60.1,
+              "magneticHeading": 57,
+              "threshold": {
+                "lat": 49.617522,
+                "lon": 6.187514
+              }
+            },
+            {
+              "ident": "24",
+              "trueHeading": 240.2,
+              "magneticHeading": 237,
+              "threshold": {
+                "lat": 49.635394,
+                "lon": 6.235603
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

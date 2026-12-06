@@ -35,7 +35,13 @@ Every airport named has to exist in `runways/`, since a position lists an airpor
 
 The runway database is regenerated at each AIRAC:
 
-1. Replace `runways/LF.json` with the database of the new cycle.
+1. Regenerate `runways/` from the sector files of the new cycle, with aras's tool. One file per ICAO prefix: `LF.json` for France, and `LS.json`, `EL.json`… for the foreign airports the sector files also describe.
+
+   ```sh
+   pnpm data convert-euroscope --sectors "<Sectors dir>" --icao "<ICAO_Airports.txt>" --out-dir ../airport-data/runways
+   ```
+
+   `--prefix LS,EL` or `--exclude LF` regenerates only some of them.
 2. Open a pull request titled `feat(runways): AIRAC <cycle>`.
 3. If a runway used in `runway-use/` disappeared or was renamed, validation fails and names the file and key to fix. Fix them in the same pull request.
 

@@ -1,0 +1,74 @@
+{
+  "$schema": "../schemas/runways.schema.json",
+  "airac": "2612",
+  "generatedAt": "2026-12-06T10:50:18.713Z",
+  "source": "EuroScope sector files",
+  "airports": {
+    "EBCI": {
+      "name": "CHARLEROI/BRUSSELS SOUTH",
+      "position": {
+        "lat": 50.46,
+        "lon": 4.452778
+      },
+      "runways": [
+        {
+          "id": "06/24",
+          "lengthM": 2096,
+          "ends": [
+            {
+              "ident": "06",
+              "trueHeading": 65.5,
+              "magneticHeading": 63,
+              "threshold": {
+                "lat": 50.45685,
+                "lon": 4.442492
+              }
+            },
+            {
+              "ident": "24",
+              "trueHeading": 245.5,
+              "magneticHeading": 243,
+              "threshold": {
+                "lat": 50.464675,
+                "lon": 4.469431
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "EBOS": {
+      "name": "OOSTENDE-BRUGGE/OOSTENDE",
+      "position": {
+        "lat": 51.198889,
+        "lon": 2.862222
+      },
+      "runways": [
+        {
+          "id": "08/26",
+          "lengthM": 2478,
+          "ends": [
+            {
+              "ident": "08",
+              "trueHeading": 76.5,
+              "magneticHeading": 75,
+              "threshold": {
+                "lat": 51.197181,
+                "lon": 2.856856
+              }
+            },
+            {
+              "ident": "26",
+              "trueHeading": 256.5,
+              "magneticHeading": 255,
+              "threshold": {
+                "lat": 51.202381,
+                "lon": 2.891439
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
